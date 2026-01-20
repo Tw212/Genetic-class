@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Genetic-class", "Genetic-class.csproj", "{4181D26A-8455-931F-D9F5-2FE2012B9165}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4181D26A-8455-931F-D9F5-2FE2012B9165}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4181D26A-8455-931F-D9F5-2FE2012B9165}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4181D26A-8455-931F-D9F5-2FE2012B9165}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4181D26A-8455-931F-D9F5-2FE2012B9165}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {57AF2A0D-CED7-4E76-AF53-067E5C2598A1}
+	EndGlobalSection
+EndGlobal
